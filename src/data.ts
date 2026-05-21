@@ -306,16 +306,16 @@ export const BEFORE_AFTER_GALLERY: BeforeAfterPair[] = [
     id: "ba1",
     title: "Complete Esthetic Veneers Replacement",
     description: "Correction of severe enamel staining, anterior micro-fractures, and crowding with six E-Max Porcelain veneers.",
-    beforeUrl: "https://images.unsplash.com/photo-1579684389782-64d84b5e901a?auto=format&fit=crop&q=80&w=400", // detailed dental examination view
-    afterUrl: "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=400", // beautiful perfect white smile
+    beforeUrl: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=600", // detailed dental examination view
+    afterUrl: "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=600", // beautiful perfect white smile
     treatmentName: "Smile Designing"
   },
   {
     id: "ba2",
     title: "Fixed Zirconia Restoration",
     description: "Reconstruction of missing pre-molar teeth using a customized CAD-CAM Zirconia multiunit bridge.",
-    beforeUrl: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=400", // pre-op dental diagnostic checking
-    afterUrl: "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=400", // confident patient smile with healthy restored teeth
+    beforeUrl: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=600", // pre-op dental diagnostic checking
+    afterUrl: "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=600", // confident patient smile with healthy restored teeth
     treatmentName: "Ceramic Crowns & Bridges"
   }
 ];
