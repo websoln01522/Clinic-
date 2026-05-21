@@ -1,0 +1,6 @@
+{
+  "name": "Auroma Dental Clinic & Oral Cancer Detection Centre",
+  "description": "Premium modern website for Auroma Dental Clinic & Oral Cancer Detection Centre in Karelibaug, Vadodara, India, offering advanced dental care and specialized non-invasive oral cancer screening.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

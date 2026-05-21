@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+
+  /* Custom Medical Blue Palettes */
+  --color-brand-50: #f4f9ff;
+  --color-brand-100: #e8f4ff;
+  --color-brand-200: #d0e7ff;
+  --color-brand-300: #a8d3ff;
+  --color-brand-400: #70b4ff;
+  --color-brand-500: #0077ff; /* Clinical Blue */
+  --color-brand-600: #005fcc;
+  --color-brand-700: #004b99;
+  --color-brand-800: #003670;
+  --color-brand-850: #092440; /* Royal Midnight Deep Blue */
+  --color-brand-900: #051a30;
+  --color-brand-950: #020d1a;
+
+  /* Specialized Teal for Hygienic Accents */
+  --color-teal-brand-50: #f0fdfa;
+  --color-teal-brand-100: #ccfbf1;
+  --color-teal-brand-500: #0d9488;
+  --color-teal-brand-600: #0f766e;
+  --color-teal-brand-700: #115e59;
+  
+  /* Amber/Gold for Elite Premium Services */
+  --color-gold-50: #fdfdf6;
+  --color-gold-500: #ca8a04;
+  --color-gold-600: #a16207;
+  --color-gold-700: #854d0e;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: #fcfdfe;
+  color: #1e293b;
+  overflow-x: hidden;
+}
+
+/* Custom transitions and scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Glassmorphism utility headers */
+.glass-header {
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(241, 245, 249, 0.8);
+}
+
+/* Text glow effects for medical status */
+.text-glow-blue {
+  text-shadow: 0 0 15px rgba(0, 119, 255, 0.15);
+}
+
+.text-glow-teal {
+  text-shadow: 0 0 15px rgba(13, 148, 136, 0.15);
+}
+
+/* Safe image filter overlay */
+.medical-image-overlay {
+  background: linear-gradient(180deg, rgba(5, 26, 48, 0.3) 0%, rgba(5, 26, 48, 0.8) 100%);
+}
